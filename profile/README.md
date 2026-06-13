@@ -76,7 +76,7 @@ for ev in client.sims.stream(sim.sim_id):
 | Python | [kranth-python](https://github.com/kranth-ai/kranth-python) | `pip install kranth` |
 | TypeScript | [kranth-typescript](https://github.com/kranth-ai/kranth-typescript) | `npm i @kranth/sdk` |
 | Rust | [kranth-rust](https://github.com/kranth-ai/kranth-rust) | `cargo add kranth` |
-| Go | [kranth-go](https://github.com/kranth-ai/kranth-go) | [setup →](https://github.com/kranth-ai/kranth-go) |
+| Go | [kranth-go](https://github.com/kranth-ai/kranth-go) | `go get github.com/Kranth-ai/kranth-go` |
 | CLI | [kranth-cli](https://github.com/kranth-ai/kranth-cli) | `npm i -g @kranth/cli` |
 
 ---
